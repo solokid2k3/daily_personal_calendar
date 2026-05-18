@@ -1,0 +1,36 @@
+name: daily_personal_calendar
+description: "Daily Personal Calendar — Task Management, Notifications & Analytics"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  # State Management
+  flutter_riverpod: ^2.6.1
+  # Networking
+  dio: ^5.7.0
+  # UI & Design
+  google_fonts: ^6.2.1
+  fl_chart: ^0.70.2
+  flutter_animate: ^4.5.2
+  flutter_staggered_animations: ^1.1.1
+  # Calendar
+  table_calendar: ^3.2.0
+  # Notifications
+  flutter_local_notifications: ^18.0.1
+  # Utilities
+  intl: ^0.20.2
+  uuid: ^4.5.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
